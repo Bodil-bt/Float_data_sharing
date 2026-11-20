@@ -13,9 +13,12 @@ with the first small float; its Profile_no continues that numbering.
 ascending=590, >600 = surface measurements. So bottom (park) data can be taken
 as Stage==290 (optionally with a depth filter, e.g. PRES>22 dbar).
 
-Oxygen: DO_mgL (mg/L), DO_umolKg (umol/kg), DO_sat (% saturation); AOU and pO2
-are derived. PRES = pressure (dbar); Depth = metric depth (m, positive down,
-from PRES via TEOS-10 gsw_z_from_p). rho = in-situ density.
+Oxygen: DO_mgL (mg/L), DO_umolKg (umol/kg) = RAW; DO_mgL_adj / DO_umolKg_adj =
+DRIFT-CORRECTED (optode sensitivity drift removed via a time-varying gain anchored
+on NOVANA surface-O2 bottles; SGAV deployment 8 only, empty for the earlier MST
+deployments). DO_sat (% saturation); AOU and pO2 are derived from the raw O2.
+PRES = pressure (dbar); Depth = metric depth (m, positive down, from PRES via
+TEOS-10 gsw_z_from_p). rho = in-situ density.
 
 Data quality: from ~11 Dec 2025 until the float was recovered (end of that
 deployment) the CTD pump stalled, corrupting salinity. PSAL and all salinity-
